@@ -1,0 +1,13 @@
+{
+  "Servers": {
+    "1": {
+      "Name": "Local PostgreSQL (slim_app)",
+      "Group": "Servers",
+      "Host": "postgres",
+      "Port": 5432,
+      "MaintenanceDB": "slim_app",
+      "Username": "slim_user",
+      "SSLMode": "prefer"
+    }
+  }
+}
